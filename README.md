@@ -34,6 +34,7 @@ Listed alphabetically. Prices and coverage change often, so compare before buyin
 - [BNESIM](https://www.bnesim.com/) - Travel eSIM with data plans and pay-as-you-go options.
 - [GigSky](https://www.gigsky.com/) - Travel data eSIMs, including plans for cruises and flights.
 - [Holafly](https://esim.holafly.com/) - Travel eSIMs, known for unlimited-data plans.
+- [IMBA Wallet](https://imbawallet.com/) - Prepaid travel eSIMs covering 150+ countries payable with USDT (TRC-20/TON), TON, BTC, or virtual Visa/Mastercard cards via web, Telegram Mini App (@imbawallet_bot), and Agent API/MCP.
 - [Maya Mobile](https://maya.net/) - Travel eSIM data plans, including unlimited options.
 - [Nomad](https://www.getnomad.app/) - Prepaid travel eSIM data plans by country and region.
 - [Roamless](https://roamless.com/) - Pay-as-you-go global eSIM with a wallet balance.
