@@ -24,6 +24,7 @@ An eSIM lets you add a mobile data plan by scanning a QR code, so you can land a
 
 - [eSIM.sh](https://esim.sh/) - Independent comparison of travel eSIM plans by country: price per GB, validity and coverage side by side.
 - [eSIMDB](https://esimdb.com/) - Database of eSIM data plans from many providers, searchable by country.
+- [myesimcompare](https://myesimcompare.com/) - Travel eSIM plan comparison by destination, in English, French, German and Japanese.
 
 ## Global eSIM providers
 
