@@ -35,6 +35,7 @@ Listed alphabetically. Prices and coverage change often, so compare before buyin
 - [GigSky](https://www.gigsky.com/) - Travel data eSIMs, including plans for cruises and flights.
 - [Holafly](https://esim.holafly.com/) - Travel eSIMs, known for unlimited-data plans.
 - [Maya Mobile](https://maya.net/) - Travel eSIM data plans, including unlimited options.
+- [NoIDeSim](https://www.noidesim.com/) - Travel eSIM data plans for 180+ countries without ID or account, paid with crypto or Telegram Stars.
 - [Nomad](https://www.getnomad.app/) - Prepaid travel eSIM data plans by country and region.
 - [Roamless](https://roamless.com/) - Pay-as-you-go global eSIM with a wallet balance.
 - [Saily](https://saily.com/) - Travel eSIM from the team behind NordVPN.
